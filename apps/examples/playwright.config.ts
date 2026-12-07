@@ -12,7 +12,7 @@ export default defineConfig({
   use: { ...devices['Desktop Chrome'], trace: 'retain-on-failure' },
   projects: [{ name: 'chromium' }],
   webServer: starters.map(({ name, port, dist }) => ({
-    command: `pnpm exec vite preview --outDir .smoke/${name}/${dist} --port ${String(port)} --strictPort`,
+    command: `pnpm exec vite preview --outDir .smoke/${name}/${dist} --port ${String(port)} --strictPort --bypass-lock`,
     url: `http://localhost:${String(port)}`,
     reuseExistingServer: false,
   })),
