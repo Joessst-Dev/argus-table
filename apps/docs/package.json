@@ -113,7 +113,7 @@
     "@fontsource/instrument-sans": "^5.3.1",
     "@fontsource/roboto": "^5.3.1",
     "argus-table": "workspace:*",
-    "astro": "^7.4.13",
+    "astro": "^7.4.14",
     "lit": "^3.3.3",
     "marked": "^18.4.0",
     "react": "^19.3.1",
