@@ -26,17 +26,17 @@
     "release": "nx run-many -t build --skip-nx-cache --exclude=storybook && changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.1.0",
     "@eslint/js": "^10.0.1",
-    "@types/node": "^22.20.5",
-    "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-lit": "^2.3.1",
-    "eslint-plugin-wc": "^3.1.0",
-    "globals": "^17.14.0",
-    "nx": "~24.0.6",
-    "prettier": "^3.10.1",
+    "@types/node": "^22.20.7",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-lit": "^2.4.0",
+    "eslint-plugin-wc": "^3.1.1",
+    "globals": "^17.15.0",
+    "nx": "~24.1.1",
+    "prettier": "^3.10.2",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.74.0"
+    "typescript-eslint": "^8.75.0"
   }
 }
