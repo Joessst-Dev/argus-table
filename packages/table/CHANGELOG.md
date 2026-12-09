@@ -1,5 +1,11 @@
 # argus-table
 
+## 1.4.1
+
+### Patch Changes
+
+- fe32b96: The package description on npm now matches what the table does today: a fast data grid web component with virtualized rows, grouping, trees, editing and export, with Lit as its only dependency.
+
 ## 1.4.0
 
 ### Minor Changes
