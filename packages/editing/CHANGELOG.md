@@ -1,5 +1,12 @@
 # @argus-table/editing
 
+## 1.4.1
+
+### Patch Changes
+
+- Updated dependencies [fe32b96]
+  - argus-table@1.4.1
+
 ## 1.4.0
 
 ### Minor Changes
