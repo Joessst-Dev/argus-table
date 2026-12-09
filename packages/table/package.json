@@ -1,7 +1,7 @@
 {
   "name": "argus-table",
   "version": "1.4.0",
-  "description": "A framework-agnostic data table web component built with Lit.",
+  "description": "A fast, framework-agnostic data grid as a web component: virtualized rows, grouping, trees, editing and export, themed with plain CSS. Lit only, with React, Vue and Angular wrappers.",
   "license": "MIT",
   "repository": {
     "type": "git",
