@@ -37,13 +37,13 @@
     "lit": "^3.3.0"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@vitest/browser-playwright": "^5.1.2",
     "argus-table": "workspace:^",
     "lit": "^3.3.3",
     "playwright": "1.63.0",
     "publint": "^0.3.25",
-    "vite": "^8.4.1",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   },
   "publishConfig": {

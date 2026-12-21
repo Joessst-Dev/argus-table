@@ -49,14 +49,14 @@
     "@angular/compiler-cli": "^22.3.4",
     "@angular/core": "^22.3.4",
     "@angular/platform-browser": "^22.3.4",
-    "@arethetypeswrong/cli": "^0.18.5",
+    "@arethetypeswrong/cli": "^0.18.6",
     "@argus-table/editing": "workspace:*",
     "@vitest/browser-playwright": "^5.1.2",
     "ng-packagr": "^22.3.0",
     "playwright": "1.63.0",
     "publint": "^0.3.25",
     "rxjs": "^7.8.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   },
   "publishConfig": {
