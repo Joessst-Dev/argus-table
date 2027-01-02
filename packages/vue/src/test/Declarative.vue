@@ -142,7 +142,5 @@ defineExpose({ sorting, clicked, table, refresh });
       :data="orders"
       :columns="[{ id: 'total', cell: (o) => h('b', o.total.toFixed()) }]"
     />
-    <!-- @vue-expect-error contentRenderer is the wrapper's own -->
-    <ArgusTable :content-renderer="{ render: () => undefined, release: () => undefined }" />
   </template>
 </template>

@@ -1,9 +1,10 @@
-import { afterEach, describe, expect, test, vi } from 'vitest';
+import { afterEach, describe, expect, expectTypeOf, test, vi } from 'vitest';
 import { createApp, h, nextTick, reactive, ref, type App, type Component } from 'vue';
 import {
   ArgusTable,
   type ArgusTableElement,
   type ArgusTableExposed,
+  type ArgusTableProps,
   type ColumnDef,
   type SortState,
 } from './index.js';
@@ -60,6 +61,12 @@ const firstCell = (el: ArgusTableElement) => {
 };
 
 describe('<ArgusTable>', () => {
+  // Checked by `typecheck`. Not in a template: vue-tsc lets unknown props through there.
+  test('leaves contentRenderer, which the wrapper sets itself, out of its props', () => {
+    expectTypeOf<ArgusTableProps<Order>>().toHaveProperty('data');
+    expectTypeOf<ArgusTableProps<Order>>().not.toHaveProperty('contentRenderer');
+  });
+
   test('sets its props as element properties and passes attributes through', async () => {
     const getRowId = (o: Order) => o.id;
     const { el } = await mount(() =>
