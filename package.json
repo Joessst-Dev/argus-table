@@ -30,13 +30,13 @@
     "@eslint/js": "^10.0.1",
     "@types/node": "^22.20.8",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
+    "eslint-config-prettier": "^10.3.0",
     "eslint-plugin-lit": "^2.4.0",
     "eslint-plugin-wc": "^3.1.1",
     "globals": "^17.15.1",
-    "nx": "~24.1.1",
+    "nx": "~24.2.1",
     "prettier": "^3.10.3",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.77.0"
+    "typescript-eslint": "^8.79.0"
   }
 }
