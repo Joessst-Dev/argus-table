@@ -188,7 +188,7 @@ export function completionAt(
   const to = cursor + (IDENTIFIER_START.exec(source.slice(cursor))?.[0].length ?? 0);
   const prefix = word.toUpperCase();
   const call = source.charAt(to) === '(';
-  const items: Suggestion[] = [
+  const items = [
     ...functions
       .filter((name) => name.startsWith(prefix))
       .sort()

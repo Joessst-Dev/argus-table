@@ -27,8 +27,8 @@ export const inferred = (
     data={orders}
     onRowClick={(e) => {
       // The row type is inferred from `data` and `columns`.
-      const row: Order = e.detail.row;
-      const detail: RowClickDetail<Order> = e.detail;
+      const row = e.detail.row satisfies Order;
+      const detail = e.detail satisfies RowClickDetail<Order>;
       return [row, detail];
     }}
     onCellClick={(e) => e.detail.row.total.toFixed()}
@@ -43,7 +43,7 @@ export const inferred = (
     onColumnResizeEnd={(e) => e.detail.columnIds.join()}
     onFormulaColumnAdd={(e) => {
       // The formula editor's proposals carry React columns.
-      const next: readonly ReactColumnDef<Order>[] = e.detail.columns;
+      const next = e.detail.columns satisfies readonly ReactColumnDef<Order>[];
       return next;
     }}
     onFormulaColumnChange={(e) => e.detail.previous.id}
@@ -135,7 +135,7 @@ export const remoteTree = (
       getRows: () => Promise.resolve({ rows: orders }),
       hasChildren: (o) => o.total > 0,
       getChildren: (request) => {
-        const parent: Order = request.parent;
+        const parent = request.parent satisfies Order;
         return parent.total > 0 ? loadChildren(request) : Promise.resolve({ rows: [] });
       },
     }}

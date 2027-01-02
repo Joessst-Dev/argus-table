@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, test, vi } from 'vitest';
 import { html } from 'lit';
 import 'argus-table';
-import type { ArgusTable, ColumnDef, DataSource, RowsRequest } from 'argus-table';
+import type { ArgusTable, ColumnDef, DataSource, PluginHost, RowsRequest } from 'argus-table';
 import { headerMenu } from '@argus-table/header-menu';
 import { downloadTable, exportTable, tableExport, type ExportDetail } from './index.js';
 import { unzip } from './test/unzip.js';
@@ -512,7 +512,7 @@ describe('downloads and the column menu', () => {
     };
     const el = await fixture({ plugins: [tableExport<Row>({ detail })] });
     const plugin = el.plugins[0] as ReturnType<typeof tableExport<Row>>;
-    const host = { element: el, announce: () => undefined } as never;
+    const host = { element: el, announce: () => undefined } as unknown as PluginHost<Row>;
     const groups = plugin.headerMenuItems('name', host);
     expect(groups.map((g) => [g.label, g.items.map((i) => i.label)])).toEqual([
       ['Export', ['CSV', 'Excel (.xlsx)', 'PDF']],
