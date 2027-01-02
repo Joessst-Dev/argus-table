@@ -74,7 +74,7 @@ export function readPath(source: unknown, path: string): unknown {
     keys = path.split('.');
     pathCache.set(path, keys);
   }
-  let value: unknown = source;
+  let value = source;
   for (const key of keys) {
     if (value === null || value === undefined) return undefined;
     value = (value as Record<string, unknown>)[key];

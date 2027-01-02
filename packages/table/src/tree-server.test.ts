@@ -1154,7 +1154,7 @@ describe('tree rows from a data source: rendering, keys and state', () => {
     expect(scroller(el).scrollTop).toBe(0);
     expect(rowAt(el, 32).getAttribute('aria-busy')).toBe('true');
     expect(focused(el)).toBe(cell);
-    expect(rowAt(el, 32).contains(cell ?? null)).toBe(true);
+    expect(rowAt(el, 32).contains(cell)).toBe(true);
   });
 
   test('focus on a loading child row moves to the child once loaded, or to the parent', async () => {

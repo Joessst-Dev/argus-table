@@ -96,7 +96,7 @@ const firstNames = [
 const lastNames = ['Moreau', 'Novak', 'Haddad', 'Kowalski', 'Rossi', 'Ivanova', 'Nguyen'];
 
 /** 37 people: a chief executive, four heads of team, two leads each and three people per lead. */
-export const people: Person[] = (() => {
+export const people = (() => {
   const list: Person[] = [
     { id: 'p1', name: 'Grace Okafor', title: 'Chief executive', team: 'Board', managerId: null },
   ];
