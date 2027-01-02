@@ -108,7 +108,7 @@
     "@argus-table/themes": "workspace:*",
     "@argus-table/vue": "workspace:*",
     "@astrojs/react": "^7.1.13",
-    "@astrojs/starlight": "^0.43.3",
+    "@astrojs/starlight": "^0.43.4",
     "@astrojs/vue": "^7.1.7",
     "@fontsource/instrument-sans": "^5.3.1",
     "@fontsource/roboto": "^5.3.1",
